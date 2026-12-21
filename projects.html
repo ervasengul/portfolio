@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20260929b">
+    <link rel="stylesheet" href="styles.css?v=20261221">
 </head>
 <body class="projects-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -43,9 +43,8 @@
 
         <section class="page-hero">
             <div class="container">
-                <p class="mono page-kicker">Engineering</p>
+                <p class="mono page-kicker">Engineering projects</p>
                 <h1 class="page-title">Projects</h1>
-                <p class="page-sub">Six things I built end to end — from Kubernetes operators to a mobile app with its own API, database and CI/CD. Click any project for the details and the source code.</p>
             </div>
         </section>
 
@@ -55,10 +54,28 @@
 
                 <div class="project-grid">
 
-                    <article class="project reveal" style="--tile:#93ba9d">
+                    <article class="project reveal" style="--tile:#a2d7de">
+                        <a class="project-media" href="projects/claridelta.html" aria-label="Open the Claridelta project page">
+                            <img src="images/illustrations/claridelta.webp" alt="Top-down illustration of an international patient office: Erva at a desk, the monitor showing a pipeline of coloured cards, with a laptop, a desk phone and headset, a passport and boarding pass, a stethoscope, a globe and a stack of folders" loading="lazy" width="1024" height="688">
+                            <span class="project-num">01</span>
+                            <span class="view-chip">View project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
+                        </a>
+                        <div class="project-meta">
+                            <span class="mono">Enterprise platform</span>
+                            <span class="mono">Laravel · PHP · 2026</span>
+                        </div>
+                        <h3 class="project-title"><a href="projects/claridelta.html">Claridelta</a></h3>
+                        <ul class="tags"><li>PHP</li><li>Laravel</li><li>MySQL</li><li>OAuth2</li><li>Twilio</li><li>Go</li><li>Docker</li></ul>
+                        <div class="project-links">
+                            <a class="u-link" href="projects/claridelta.html">Project details <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+                            <span class="note">Private repo · first client Medipol</span>
+                        </div>
+                    </article>
+
+                    <article class="project reveal reveal-delay-1" style="--tile:#93ba9d">
                         <a class="project-media" href="projects/cluster-optimizer.html" aria-label="Open the Intelligent Cluster Optimizer project page">
                             <img src="images/illustrations/cluster.webp" alt="Top-down illustration of a small data-center room: three rows of server racks and a person with a laptop crouching beside one" loading="lazy" width="1024" height="688">
-                            <span class="project-num">01</span>
+                            <span class="project-num">02</span>
                             <span class="view-chip">View project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
                         </a>
                         <div class="project-meta">
@@ -66,12 +83,6 @@
                             <span class="mono">Go · Kubernetes · 2026</span>
                         </div>
                         <h3 class="project-title"><a href="projects/cluster-optimizer.html">Intelligent Cluster Optimizer</a></h3>
-                        <p class="project-desc">
-                            My graduation project, now a <strong>published arXiv paper</strong>. A Go operator reads
-                            container usage history, forecasts demand with Holt-Winters and right-sizes
-                            Kubernetes resource requests — every change passes a chain of safety checks before
-                            it is applied. It cut cost by <strong>20–40% on GKE</strong> in evaluation.
-                        </p>
                         <ul class="tags"><li>Go</li><li>Kubernetes API</li><li>Custom Operator</li><li>Holt-Winters</li><li>Docker</li></ul>
                         <div class="project-links">
                             <a class="u-link" href="projects/cluster-optimizer.html">Project details <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
@@ -80,10 +91,10 @@
                         </div>
                     </article>
 
-                    <article class="project reveal reveal-delay-1" style="--tile:#e6c595">
+                    <article class="project reveal" style="--tile:#e6c595">
                         <a class="project-media" href="projects/yedik.html" aria-label="Open the Yedik: The App project page">
                             <img src="images/illustrations/yedik.webp" alt="Top-down illustration of a round restaurant table with plates of food; a woman photographs the meal with her phone while a friend sits across" loading="lazy" width="1024" height="688">
-                            <span class="project-num">02</span>
+                            <span class="project-num">03</span>
                             <span class="view-chip">View project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
                         </a>
                         <div class="project-meta">
@@ -91,23 +102,18 @@
                             <span class="mono">React Native · Go · 2026</span>
                         </div>
                         <h3 class="project-title"><a href="projects/yedik.html">Yedik: The App</a></h3>
-                        <p class="project-desc">
-                            A social restaurant-rating app for Istanbul, built end to end: <strong>Go API</strong>,
-                            <strong>React Native</strong> client, PostgreSQL with 225,000+ venues and a GitHub
-                            Actions pipeline that tests and ships every push. Your feed shows only the people you
-                            follow — no algorithm, no ads.
-                        </p>
                         <ul class="tags"><li>React Native</li><li>Expo</li><li>Go</li><li>PostgreSQL</li><li>Docker</li><li>GitHub Actions</li></ul>
                         <div class="project-links">
                             <a class="u-link" href="projects/yedik.html">Project details <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
-                            <span class="note">Private repo · App Store launch in preparation</span>
+                            <a class="u-link" href="https://apps.apple.com/app/id6816682882" target="_blank" rel="noopener noreferrer">On the App Store <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                            <span class="note">Private repo</span>
                         </div>
                     </article>
 
-                    <article class="project reveal" style="--tile:#a4d2cc">
+                    <article class="project reveal reveal-delay-1" style="--tile:#a4d2cc">
                         <a class="project-media" href="projects/medical-document-ai.html" aria-label="Open the Medical Document AI project page">
                             <img src="images/illustrations/medical.webp" alt="Top-down illustration of a clinic desk: a doctor at a laptop with a stack of medical documents, a stethoscope and a clipboard" loading="lazy" width="1024" height="688">
-                            <span class="project-num">03</span>
+                            <span class="project-num">04</span>
                             <span class="view-chip">View project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
                         </a>
                         <div class="project-meta">
@@ -115,13 +121,6 @@
                             <span class="mono">Python · MedGemma · 2025</span>
                         </div>
                         <h3 class="project-title"><a href="projects/medical-document-ai.html">Medical Document AI</a></h3>
-                        <p class="project-desc">
-                            Turns messy, multilingual clinical documents into clean structured data for
-                            medical-tourism pre-evaluation. I <strong>fine-tuned MedGemma-4B with QLoRA</strong> to
-                            extract diagnoses, medications, procedures and dates into JSON, paired it with
-                            NLLB-200 for translation, and assembled a chronological timeline clinicians can read
-                            at a glance.
-                        </p>
                         <ul class="tags"><li>Python</li><li>MedGemma-4B</li><li>QLoRA</li><li>NLLB-200</li><li>Hugging Face</li></ul>
                         <div class="project-links">
                             <a class="u-link" href="projects/medical-document-ai.html">Project details <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
@@ -129,10 +128,10 @@
                         </div>
                     </article>
 
-                    <article class="project reveal reveal-delay-1" style="--tile:#f09f86">
+                    <article class="project reveal" style="--tile:#f09f86">
                         <a class="project-media" href="projects/emotion-recognition.html" aria-label="Open the Real-Time Emotion Recognition project page">
                             <img src="images/illustrations/emotion.webp" alt="Top-down illustration of a festival stand: a table with a monitor, laptop and webcam on a tripod, three visitors watching and Erva presenting" loading="lazy" width="1024" height="688">
-                            <span class="project-num">04</span>
+                            <span class="project-num">05</span>
                             <span class="view-chip">View project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
                         </a>
                         <div class="project-meta">
@@ -140,12 +139,6 @@
                             <span class="mono">TEKNOFEST · CNN · 2025</span>
                         </div>
                         <h3 class="project-title"><a href="projects/emotion-recognition.html">Real-Time Emotion Recognition</a></h3>
-                        <p class="project-desc">
-                            Detects and classifies <strong>seven facial expressions in real time</strong> from a
-                            webcam: a CNN trained on facial-expression datasets, an OpenCV pipeline for
-                            multi-person face tracking, and a timed game with scoring and a leaderboard — run
-                            live for visitors at our TEKNOFEST 2025 stand.
-                        </p>
                         <ul class="tags"><li>Python</li><li>TensorFlow</li><li>Keras</li><li>OpenCV</li><li>CNN</li></ul>
                         <div class="project-links">
                             <a class="u-link" href="projects/emotion-recognition.html">Project details <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
@@ -153,10 +146,10 @@
                         </div>
                     </article>
 
-                    <article class="project reveal" style="--tile:#b4b5dd">
+                    <article class="project reveal reveal-delay-1" style="--tile:#b4b5dd">
                         <a class="project-media" href="projects/weather-interpolation.html" aria-label="Open the Weather Interpolation project page">
                             <img src="images/illustrations/weather.webp" alt="Top-down illustration of a small weather station in a field: an anemometer mast, a rain gauge, an instrument box and Erva holding a tablet" loading="lazy" width="1024" height="688">
-                            <span class="project-num">05</span>
+                            <span class="project-num">06</span>
                             <span class="view-chip">View project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
                         </a>
                         <div class="project-meta">
@@ -164,12 +157,6 @@
                             <span class="mono">Python · SciPy · 2025</span>
                         </div>
                         <h3 class="project-title"><a href="projects/weather-interpolation.html">Weather Interpolation</a></h3>
-                        <p class="project-desc">
-                            Reconstructs and forecasts weather trends from NOAA meteorological data. I implemented
-                            and compared <strong>linear, polynomial and cubic-spline interpolation</strong>, then
-                            separated trend, seasonal and residual components with time-series decomposition,
-                            Fourier analysis and autocorrelation.
-                        </p>
                         <ul class="tags"><li>Python</li><li>NumPy</li><li>SciPy</li><li>Cubic Splines</li><li>Fourier Analysis</li></ul>
                         <div class="project-links">
                             <a class="u-link" href="projects/weather-interpolation.html">Project details <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
@@ -177,10 +164,10 @@
                         </div>
                     </article>
 
-                    <article class="project reveal reveal-delay-1" style="--tile:#efcf7b">
+                    <article class="project reveal" style="--tile:#efcf7b">
                         <a class="project-media" href="projects/battery-monitor.html" aria-label="Open the Car Battery Monitor project page">
                             <img src="images/illustrations/battery.webp" alt="Top-down illustration of an electronics workbench: a breadboard with jumper wires, an LCD module, a bench power supply, a multimeter and a car battery" loading="lazy" width="1024" height="688">
-                            <span class="project-num">06</span>
+                            <span class="project-num">07</span>
                             <span class="view-chip">View project <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></span>
                         </a>
                         <div class="project-meta">
@@ -188,12 +175,6 @@
                             <span class="mono">PIC16F877A · C · 2024</span>
                         </div>
                         <h3 class="project-title"><a href="projects/battery-monitor.html">Car Battery Monitor</a></h3>
-                        <p class="project-desc">
-                            An embedded system on a PIC16F877A that reads car-battery voltage in real time and
-                            shows its health — from CRITICAL to CHARGING — on an LCD. I designed the
-                            <strong>voltage-divider circuit</strong> that brings the battery into the ADC's
-                            0–5&nbsp;V range and wrote the firmware in embedded C.
-                        </p>
                         <ul class="tags"><li>PIC16F877A</li><li>Embedded C</li><li>MPLAB X</li><li>ADC</li><li>Circuit Design</li></ul>
                         <div class="project-links">
                             <a class="u-link" href="projects/battery-monitor.html">Project details <svg viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
@@ -213,7 +194,6 @@
                         <p class="mono">More code</p>
                         <h2 class="section-title">Archive<span class="count">11 repositories</span></h2>
                     </div>
-                    <p class="section-sub">Coursework, systems programming and small experiments — all public on GitHub.</p>
                 </div>
 
                 <ul class="archive-list reveal">
@@ -245,6 +225,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=20260929b"></script>
+    <script src="script.js?v=20261221"></script>
 </body>
 </html>

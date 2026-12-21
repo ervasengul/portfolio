@@ -14,16 +14,9 @@ CDN = "https://d8j0ntlcm91z4.cloudfront.net/user_3Ih5RksuIE9koNwGBrvsdqW8kld/"
 OUT = os.path.join(os.path.dirname(__file__), "..", "images", "illustrations")
 
 ASSETS = [
-    # hero: 4k upscale of the top-down "coding at the desk" scene
-    ("hf_20260927_170911_d4ba18ab-a6e7-44df-8c2a-6b9cf24b9eaf.png", "hero-2048.webp", 2048),
-    ("hf_20260927_170911_d4ba18ab-a6e7-44df-8c2a-6b9cf24b9eaf.png", "hero-1200.webp", 1200),
-    # project covers (1024 x 688 originals)
-    ("hf_20260927_170829_c9f757b2-0988-4029-931f-bbcc26692ade.png", "cluster.webp", 1024),
-    ("hf_20260927_170829_ba845331-0f76-424c-ad62-3f6c76c24a29.png", "yedik.webp", 1024),
-    ("hf_20260927_170829_b06b158e-b241-4f2d-ac2e-9f2ffdf8979c.png", "medical.webp", 1024),
-    ("hf_20260927_170828_d4359e0c-5857-4491-b3e6-a6b8b3a53b1b.png", "emotion.webp", 1024),
-    ("hf_20260927_170829_805d2a5c-2f8a-492c-a81f-ba07b9c6201f.png", "weather.webp", 1024),
-    ("hf_20260927_170831_ba127b44-836e-4415-8f19-bda57fdcff54.png", "battery.webp", 1024),
+    # Claridelta project cover candidates (1536 x 1024 originals, 3:2)
+    ("hf_20261221_133725_1ff4e043-1b41-42fb-abd9-3c2ae637f5e7.png", "claridelta-a.webp", 1024),
+    ("hf_20261221_133726_a9143502-815c-4aaa-8005-a78ff09a3351.png", "claridelta-b.webp", 1024),
 ]
 
 
