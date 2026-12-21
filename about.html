@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="styles.css?v=20260929b">
+    <link rel="stylesheet" href="styles.css?v=20261221">
 </head>
 <body class="about-page">
     <a class="skip-link" href="#main">Skip to content</a>
@@ -45,7 +45,6 @@
             <div class="container">
                 <p class="mono page-kicker">About me</p>
                 <h1 class="page-title">Hi, I’m Erva</h1>
-                <p class="page-sub">Computer engineer in Istanbul — I design, build and ship.</p>
             </div>
         </section>
 
@@ -62,24 +61,22 @@
                     </figure>
 
                     <div class="cv-paper reveal">
-                        <a class="cv-doc" href="CVLER/Erva_Sengul_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open my résumé (PDF, 2 pages) in a new tab">
-                            <span class="cv-doc-top">
-                                <img src="images/portrait.webp" alt="" width="800" height="1000" loading="lazy">
-                                <span class="cv-doc-head">
-                                    <strong>Erva Şengül</strong>
-                                    <span>Computer Engineer</span>
-                                    <i></i><i class="short"></i>
-                                </span>
-                            </span>
-                            <span class="cv-doc-checks" aria-hidden="true">
-                                <span><b></b><i></i></span><span><b></b><i></i></span>
-                                <span><b></b><i></i></span><span><b></b><i></i></span>
-                            </span>
-                            <span class="cv-doc-lines" aria-hidden="true"><i></i><i></i><i class="short"></i></span>
-                            <span class="cv-doc-sign hand" aria-hidden="true">Erva</span>
+                        <a class="cv-sheet" href="CVLER/Erva_Sengul_Resume.pdf" target="_blank" rel="noopener noreferrer" aria-label="Open my résumé (PDF, 2 pages) in a new tab">
+                            <span class="cv-sheet-tag mono"><span>Résumé</span><span>PDF · 2 pages</span></span>
+                            <span class="cv-sheet-name">Erva Şengül</span>
+                            <span class="cv-sheet-role">Computer Engineer · Infrastructure &amp; AI</span>
+                            <ul class="cv-sheet-rows mono" aria-hidden="true">
+                                <li>Istanbul, Türkiye</li>
+                                <li>Published on arXiv · 2607.26503</li>
+                                <li>Go · Python · PHP · Kubernetes</li>
+                            </ul>
+                            <span class="cv-sheet-sign hand" aria-hidden="true">Erva</span>
                         </a>
-                        <a class="btn btn-solid cv-download" href="CVLER/Erva_Sengul_Resume.pdf" download="Erva_Sengul_Resume.pdf">Download résumé <svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
-                        <p class="mono cv-meta">PDF · 2 pages</p>
+                        <div class="cv-actions">
+                            <a class="btn btn-solid" href="CVLER/Erva_Sengul_Resume.pdf" download="Erva_Sengul_Resume.pdf">Download résumé <svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></a>
+                            <a class="btn btn-ghost" href="CVLER/Erva_Sengul_Resume.pdf" target="_blank" rel="noopener noreferrer">Open in a new tab <svg viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+                        </div>
+                        <p class="mono cv-meta">Updated September 2026</p>
                     </div>
 
                     <div class="about-copy reveal reveal-delay-1">
@@ -91,8 +88,13 @@
                         <p>
                             What pulls me in is taking something that already works and making it work better:
                             a cluster that stops wasting money, a model that reads messy medical records, an app
-                            that makes deciding where to eat a little easier. Right now that's
-                            <a href="designs.html#yedik">Yedik</a> — I'm building it end to end, from the Go API to the App Store.
+                            that makes deciding where to eat a little easier.
+                        </p>
+                        <p>
+                            Right now that is <a href="projects/claridelta.html">Claridelta</a>: an enterprise
+                            platform for international patient operations that I’m building end to end with
+                            Medipol, from the first lead to the hospital registration. Before it I shipped
+                            <a href="designs.html#yedik">Yedik</a>, my restaurant-rating app, which is on the App Store.
                         </p>
 
                         <ul class="stickers" aria-label="Things I love">
@@ -102,6 +104,7 @@
 
                         <ul class="fact-list">
                             <li><span class="k">Based in</span><span class="v">Istanbul, Türkiye</span></li>
+                            <li><span class="k">Working on</span><span class="v"><a href="projects/claridelta.html">Claridelta</a> — with Medipol</span></li>
                             <li><span class="k">Publication</span><span class="v"><a href="https://arxiv.org/abs/2607.26503" target="_blank" rel="noopener noreferrer">Safety-Gated Autoscaling — arXiv:2607.26503, 2026</a></span></li>
                             <li><span class="k">Currently reading</span><span class="v">The Phoenix Project — Kim, Behr &amp; Spafford</span></li>
                         </ul>
@@ -119,6 +122,6 @@
         </div>
     </footer>
 
-    <script src="script.js?v=20260929b"></script>
+    <script src="script.js?v=20261221"></script>
 </body>
 </html>
